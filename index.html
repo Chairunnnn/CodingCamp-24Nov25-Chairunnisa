@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List Nisa</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="m-4">
+        <h1 class="text-2xl font-bold">To-do List</h1>
+    </header>
+
+    <main>
+      <div class="app-card">
+        <section class="m-4">
+            <form class="m-4 form-row" onsubmit="event.preventDefault(); validateForm()">
+                <input type="text" class="todo-input" id="todo-input" placeholder="What do you want to do?">
+                <input type="date" class="todo-input" id="todo-date" placeholder="date today">
+                <button type="submit" class="add-btn">Add Todo</button>
+            </form>
+        </section>
+
+        <section class="control-bar">
+            <div></div>
+            <div class="controls">
+              <button class="btn-clear" onclick="ClearTodos()">Clear All</button>
+              <button class="btn-filter" onclick="filterTodos()">Filter</button>
+            </div>
+        </section>
+
+        <section class="pt-2 list-section">
+            <header>
+                <h1 class="list-title">List Todo</h1>
+            </header>
+            <ul class="pt-2" id="todo-list"></ul>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Chairunnisa, All rights reserved</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
